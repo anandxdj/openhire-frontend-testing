@@ -1,0 +1,45 @@
+{
+  "name": "agentic-hiring-backend",
+  "module": "src/app.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun --watch run src/app.ts",
+    "start": "bun src/app.ts",
+    "build": "bun run typecheck",
+    "typecheck": "bun x tsc --noEmit",
+    "test": "bun test",
+    "gen:types": "bun x supabase gen types typescript --project-id $SUPABASE_PROJECT_ID > src/common/types/database.types.ts"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^3.0.0",
+    "@types/bun": "latest",
+    "@types/cookie-parser": "^1.4.10",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^25.6.2",
+    "@types/pg": "^8.11.10",
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@langchain/anthropic": "^1.4.0",
+    "@langchain/core": "^1.1.45",
+    "@langchain/google-genai": "^2.1.30",
+    "@langchain/langgraph": "^1.3.0",
+    "@langchain/langgraph-checkpoint-postgres": "^1.0.0",
+    "@supabase/supabase-js": "^2.53.0",
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "deepagents": "^1.10.0",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "langchain": "^1.4.0",
+    "pg": "^8.13.0",
+    "redis": "^5.12.1",
+    "resend": "^6.12.3",
+    "socket.io": "^4.8.3",
+    "zod": "^4.4.3"
+  }
+}
